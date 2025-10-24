@@ -1,31 +1,98 @@
-<h1 align="center">Hi 👋, I'm Harish C</h1>
-<h3 align="center">A passionate full-stack developer in training</h3>
+<!-- PROFILE HEADER -->
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00C7FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B,+I'm+Harish+C;A+Passionate+Full-Stack+Developer+in+Training;Building+Projects+%26+Learning+Every+Day!" alt="Typing SVG" />
+</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=harish-chougule&label=Profile%20views&color=0e75b6&style=flat" alt="harish-chougule" /> </p>
+---
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=harish-chougule" alt="harish-chougule" /></a> </p>
-
-- 🔭 I’m currently working on **Frontend Projects**
-
-- 🌱 I’m currently learning **Full Stack Development (MERN Stack) - Data Structures & Algorithms - React & Vue.js frameworks - GSAP animations - Backend technologies**
-
-- 📝 I regularly write articles on [Full Stack Developmentt - Machine Learning basics - Learning experiences](Full Stack Developmentt - Machine Learning basics - Learning experiences)
-
-- 💬 Ask me about **I'm currently mastering the full stack while building a strong foundation in Data Structures and Algorithms. I love creating interactive web experiences and solving complex problems.**
-
-- ⚡ Fun fact **I believe humor makes better code! 😄**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/https://x.com/harishh_c" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://x.com/harishh_c" height="30" width="40" /></a>
-<a href="https://hashnode.com/https://hashnode.com/@harishbuilds" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="https://hashnode.com/@harishbuilds" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350" alt="coding animation" />
+<br>
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=Harishbuilds&label=Profile%20Views&color=00C7FF&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Harishbuilds?label=Followers&style=flat-square&color=00C7FF" alt="Followers Badge" />
+  <img src="https://img.shields.io/github/stars/Harishbuilds?label=Stars&style=flat-square&color=00C7FF" alt="Stars Badge" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=harish-chougule&show_icons=true&locale=en&layout=compact" alt="harish-chougule" /></p>
+### 🚀 About Me
+> I'm **Harish C**, a passionate *Full Stack Developer in training* who loves building interactive web experiences and solving real-world problems through code.  
+> Currently mastering the **MERN Stack**, while strengthening my **Data Structures & Algorithms** foundation and exploring **GSAP animations** for dynamic UI.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=harish-chougule&show_icons=true&locale=en" alt="harish-chougule" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=harish-chougule&" alt="harish-chougule" /></p>
+### 📚 Learning Journey
+🌱 I’m currently diving deep into:
+- Full Stack Development (**MERN Stack**)
+- **Data Structures & Algorithms**
+- **React.js** and advanced frontend frameworks
+- **GSAP animations** for seamless UI/UX
+- **Backend technologies** & API integration
+
+---
+
+### 💬 Let's Talk About
+- React.js development  
+- GSAP animations & UI motion design  
+- Frontend architecture  
+- Problem-solving strategies  
+
+---
+
+### 📝 I Write About
+- Full Stack Development  
+- Machine Learning basics  
+- My learning experiences and projects  
+
+📘 Check out my blogs on [Hashnode](https://hashnode.com/@harishbuilds)
+
+---
+
+### ⚡ Fun Fact
+> I think coding is like cooking — mix logic, design, and patience to create something amazing 🍳💻
+
+---
+
+### 🌐 Connect with Me
+<p align="center">
+  <a href="https://x.com/harishh_c" target="_blank"><img src="https://skillicons.dev/icons?i=twitter" width="40" height="40" alt="Twitter" /></a>
+  <a href="https://hashnode.com/@harishbuilds" target="_blank"><img src="https://skillicons.dev/icons?i=hashnode" width="40" height="40" alt="Hashnode" /></a>
+  <a href="https://github.com/Harishbuilds" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" /></a>
+  <a href="mailto:harish.builds@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Email" /></a>
+</p>
+
+---
+
+### 🛠️ Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,nodejs,express,mongodb,python,flask,mysql,git,github,vscode" />
+</p>
+
+---
+
+### 🚀 My GitHub Stats
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Harishbuilds&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Harishbuilds&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harishbuilds&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### ✨ Quote I Live By
+> _“Code is like humor. When you have to explain it, it’s bad.”_ — Cory House
+
+---
+
+### 💡 Current Focus
+> 🧩 Building real-world full-stack projects  
+> 🚀 Enhancing DSA & backend skills  
+> 🎯 Growing every single day as a developer  
+
+---
+
+<p align="center">Made with ❤️ and logic by <b>Harish C</b></p>
