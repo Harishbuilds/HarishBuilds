@@ -18,24 +18,21 @@
 
 ### 🚀 About Me
 > I'm **Harish C**, a passionate *Full Stack Developer in training* who loves building interactive web experiences and solving real-world problems through code.  
-> Currently mastering the **MERN Stack**, while strengthening my **Data Structures & Algorithms** foundation and exploring **GSAP animations** for dynamic UI.
-
+> Currently mastering the **MERN Stack**, while strengthening my **Data Structures & Algorithms**
 ---
 
 ### 📚 Learning Journey
 🌱 I’m currently diving deep into:
 - Full Stack Development (**MERN Stack**)
 - **Data Structures & Algorithms**
-- **React.js** and advanced frontend frameworks
-- **GSAP animations** for seamless UI/UX
-- **Backend technologies** & API integration
+
 
 ---
 
 ### 💬 Let's Talk About
 - React.js development  
 - GSAP animations & UI motion design  
-- Frontend architecture  
+
 - Problem-solving strategies  
 
 ---
@@ -89,7 +86,7 @@
 ---
 
 ### 💡 Current Focus
-> 🧩 Building real-world full-stack projects  
+> 🧩  learning to bBuild real-world full-stack projects  
 > 🚀 Enhancing DSA & backend skills  
 > 🎯 Growing every single day as a developer  
 
