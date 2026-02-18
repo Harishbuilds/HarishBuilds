@@ -27,24 +27,7 @@
 - **Data Structures & Algorithms**
 
 
----
 
-### 💬 Let's Talk About
-- React.js development  
-- GSAP animations & UI motion design  
-
-- Problem-solving strategies  
-
----
-
-### 📝 I Write About
-- Full Stack Development  
-- Machine Learning basics  
-- My learning experiences and projects  
-
-📘 Check out my blogs on [Hashnode](https://hashnode.com/@harishbuilds)
-
----
 
 ### ⚡ Fun Fact
 > I think coding is like cooking — mix logic, design, and patience to create something amazing 🍳💻
